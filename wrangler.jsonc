@@ -16,5 +16,9 @@
   ],
   "observability": {
     "enabled": true
-  }
+  },
+  // Required by `wrangler preview`, which Workers Builds runs for non-production branches.
+  // Previews don't inherit top-level bindings; WORKER_SELF_REFERENCE is only used for ISR
+  // revalidation, which this static site doesn't use, so no preview-specific bindings are needed.
+  "previews": {}
 }
