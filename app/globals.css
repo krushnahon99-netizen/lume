@@ -161,3 +161,22 @@
     @apply bg-background text-foreground;
   }
 }
+
+@theme inline {
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+}
+
+:root.lume {
+  color-scheme: dark;
+  --background: oklch(0.17 0.012 60);
+  --foreground: oklch(0.95 0.015 80);
+  --card: oklch(0.22 0.014 60);
+  --card-foreground: oklch(0.95 0.015 80);
+  --primary: oklch(0.8 0.12 70);
+  --primary-foreground: oklch(0.2 0.02 60);
+  --muted: oklch(0.27 0.014 60);
+  --muted-foreground: oklch(0.75 0.02 75);
+  --border: oklch(1 0 0 / 12%);
+  --ring: oklch(0.8 0.12 70);
+}
