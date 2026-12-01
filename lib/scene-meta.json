@@ -1,0 +1,144 @@
+{
+  "lights": [
+    {
+      "name": "SUN \u00b7 low golden late-afternoon light",
+      "type": "SUN",
+      "pos": [
+        -7.0,
+        3.0,
+        3.0
+      ],
+      "dir": [
+        0.8137,
+        -0.3487,
+        -0.465
+      ],
+      "color": [
+        1.0,
+        0.73,
+        0.45
+      ],
+      "energy": 2.1
+    },
+    {
+      "name": "WINDOW \u00b7 broad soft sky fill",
+      "type": "AREA",
+      "pos": [
+        -2.68,
+        2.0,
+        0.04
+      ],
+      "dir": [
+        0.8934,
+        -0.4323,
+        -0.1225
+      ],
+      "color": [
+        0.78,
+        0.86,
+        1.0
+      ],
+      "energy": 85.0,
+      "size": 1.85,
+      "size_y": 1.6
+    },
+    {
+      "name": "BOUNCE \u00b7 soft room return",
+      "type": "AREA",
+      "pos": [
+        1.0,
+        3.1,
+        2.6
+      ],
+      "dir": [
+        -0.2937,
+        -0.6119,
+        -0.7343
+      ],
+      "color": [
+        1.0,
+        0.88,
+        0.72
+      ],
+      "energy": 40.0,
+      "size": 3.0,
+      "size_y": 3.0
+    },
+    {
+      "name": "LAMP \u00b7 downward 2700 K pool",
+      "type": "AREA",
+      "pos": [
+        0.59,
+        1.5,
+        -0.88
+      ],
+      "dir": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "color": [
+        1.0,
+        0.64,
+        0.3
+      ],
+      "energy": 35.0,
+      "size": 0.3,
+      "size_y": 0.3
+    },
+    {
+      "name": "LAMP \u00b7 warm shade and wall glow",
+      "type": "POINT",
+      "pos": [
+        0.59,
+        1.65,
+        -0.88
+      ],
+      "dir": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "color": [
+        1.0,
+        0.61,
+        0.25
+      ],
+      "energy": 23.0
+    }
+  ],
+  "camera": {
+    "pos": [
+      3.05,
+      2.5,
+      5.15
+    ],
+    "dir": [
+      -0.5096,
+      -0.202,
+      -0.8364
+    ],
+    "lens": 43.0,
+    "sensor": 36.0
+  },
+  "world": {
+    "color": [
+      0.58,
+      0.69,
+      0.82
+    ],
+    "strength": 0.16
+  },
+  "collections": {
+    "00 \u00b7 Studio": 0,
+    "01 \u00b7 Architecture": 21,
+    "02 \u00b7 Oak floor": 300,
+    "03 \u00b7 Reading chair": 25,
+    "04 \u00b7 Side table": 16,
+    "05 \u00b7 Bookshelf": 328,
+    "06 \u00b7 Textiles": 41,
+    "07 \u00b7 Window & plants": 70,
+    "08 \u00b7 Lighting": 16,
+    "09 \u00b7 Camera": 2
+  }
+}
